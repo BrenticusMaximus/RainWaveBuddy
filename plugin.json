@@ -1,0 +1,11 @@
+{
+  "name": "RainWave Buddy",
+  "author": "Brent + Codex",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["music", "rainwave", "radio"],
+    "description": "Play Rainwave stations on Steam Deck with quick station controls and now/upcoming metadata.",
+    "image": "https://opengraph.githubassets.com/1/SteamDeckHomebrew/PluginLoader"
+  }
+}
