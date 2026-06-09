@@ -2,6 +2,11 @@
 
 <a href='https://ko-fi.com/U6U516PSAI' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi5.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
 
+<br>
+<a href="https://discord.gg/Smh4K5Ad">For support, suggestions, etc. please visit my Discord</a>.
+<br>
+
+
 ![RainWave Buddy screenshot](https://images.steamusercontent.com/ugc/14615826632201932920/B6B7DAA12DD5B7878891F585A55A3D578E2C6D1D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
 RainWave Buddy is a Decky Loader plugin for Steam Deck that streams live music from [Rainwave](https://rainwave.cc/).
